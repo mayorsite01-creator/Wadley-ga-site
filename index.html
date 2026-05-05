@@ -1,0 +1,1400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mayor Harold Moore | Official Digital Office | Wadley, Georgia</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'navy': {
+              950: '#000c1a',
+              900: '#001428',
+              800: '#001e3d',
+              700: '#002B5C',   /* Deep Navy — primary */
+              600: '#003370',
+              500: '#004080',
+              400: '#1a5fa8',
+              300: '#4a8fd4',
+              200: '#8ab8e8',
+              100: '#cce0f5',
+            },
+            'gold': {
+              900: '#3a2800',
+              800: '#664700',
+              700: '#8a6200',
+              600: '#a07800',
+              500: '#B89A2A',   /* Metallic Gold — accent */
+              400: '#CDB045',
+              300: '#ddc870',
+              200: '#eedc9a',
+              100: '#faf3d0',
+            },
+            'cream': {
+              100: '#f6f8fa',
+              150: '#eef1f5',
+              200: '#e8edf2',
+              300: '#cdd6e0',
+              400: '#8a9db0',
+              500: '#526070',
+              600: '#2a3a4a',
+            },
+          },
+          fontFamily: {
+            display: ['Cormorant Garamond', 'Georgia', 'serif'],
+            body:    ['DM Sans', 'system-ui', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    /* ── CSS CUSTOM PROPERTIES ──────────────────── */
+    :root {
+      --navy-darkest:  #000c1a;
+      --navy-dark:     #001428;
+      --navy-deep:     #001e3d;
+      --navy-main:     #002B5C;
+      --navy-mid:      #004080;
+      --gold-main:      #B89A2A;
+      --gold-light:     #CDB045;
+      --gold-pale:      #eedc9a;
+      --slate-wash:      #faf3d0;
+      --white:          #ffffff;
+      --slate-light:    #f6f8fa;
+      --slate-mid:      #e8edf2;
+      --slate-border:   #cdd6e0;
+      --text-dark:      #0a1020;
+      --text-mid:       #2a3a4a;
+    }
+
+    /* ── BASE ────────────────────────────────────── */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'DM Sans', system-ui, sans-serif;
+      background: var(--white);
+      color: var(--text-dark);
+      -webkit-font-smoothing: antialiased;
+    }
+    ::selection { background: var(--gold-main); color: var(--navy-dark); }
+
+    /* ── NOISE TEXTURE ────────────────────────────── */
+    .noise::after {
+      content: '';
+      position: absolute; inset: 0;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.045'/%3E%3C/svg%3E");
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    /* ── TYPOGRAPHY ───────────────────────────────── */
+    .font-display { font-family: 'Cormorant Garamond', Georgia, serif; }
+
+    /* ── NAV ──────────────────────────────────────── */
+    #navbar {
+      transition: background 0.4s ease, box-shadow 0.4s ease, padding 0.4s ease;
+    }
+    #navbar.scrolled {
+      background: rgba(8, 15, 10, 0.97) !important;
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      box-shadow: 0 2px 40px rgba(0,0,0,0.45);
+      padding-top: 0.7rem !important;
+      padding-bottom: 0.7rem !important;
+    }
+
+    /* ── NAV LINK ─────────────────────────────────── */
+    .nav-link {
+      position: relative;
+      color: rgba(255,255,255,0.72);
+      font-size: 0.8rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      transition: color 0.2s ease;
+    }
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      bottom: -3px; left: 0;
+      width: 0; height: 1px;
+      background: var(--gold-main);
+      transition: width 0.25s ease;
+    }
+    .nav-link:hover { color: #fff; }
+    .nav-link:hover::after { width: 100%; }
+
+    /* ── BUTTON: GHOST ────────────────────────────── */
+    .btn-ghost {
+      border: 1px solid rgba(255,255,255,0.3);
+      color: rgba(255,255,255,0.85);
+      font-family: 'DM Sans', sans-serif;
+      font-weight: 500;
+      font-size: 0.75rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      transition: background 0.22s ease, border-color 0.22s ease,
+                  color 0.22s ease, transform 0.18s ease;
+    }
+    .btn-ghost:hover {
+      background: rgba(255,255,255,0.08);
+      border-color: rgba(255,255,255,0.55);
+      color: #fff;
+      transform: translateY(-1px);
+    }
+    .btn-ghost:active { transform: translateY(0); }
+
+    /* ── BUTTON: PRIMARY FOREST GREEN ─────────────── */
+    .btn-green {
+      background: linear-gradient(135deg, #001e3d 0%, var(--navy-main) 50%, #004080 100%);
+      background-size: 200% 200%;
+      background-position: 0% 50%;
+      color: #fff;
+      font-family: 'DM Sans', sans-serif;
+      font-weight: 700;
+      font-size: 0.75rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      border: 1px solid rgba(0,43,92,0.5);
+      box-shadow: 0 4px 20px rgba(0,43,92,0.38), inset 0 1px 0 rgba(255,255,255,0.1);
+      transition: background-position 0.4s ease, transform 0.18s ease, box-shadow 0.22s ease;
+    }
+    .btn-green:hover {
+      background-position: 100% 50%;
+      transform: translateY(-2px);
+      box-shadow: 0 8px 32px rgba(0,43,92,0.52), inset 0 1px 0 rgba(255,255,255,0.14);
+    }
+    .btn-green:active {
+      transform: translateY(0);
+      box-shadow: 0 3px 12px rgba(0,43,92,0.38);
+    }
+
+    /* ── BUTTON: GOLD (support/accent) ───────────── */
+    .btn-gold {
+      background: linear-gradient(135deg, #8a6200 0%, var(--gold-main) 50%, #CDB045 100%);
+      background-size: 200% 200%;
+      background-position: 0% 50%;
+      color: var(--navy-dark);
+      font-family: 'DM Sans', sans-serif;
+      font-weight: 700;
+      font-size: 0.72rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      border: 1px solid rgba(184,154,42,0.6);
+      box-shadow: 0 2px 14px rgba(184,154,42,0.3);
+      transition: background-position 0.4s ease, transform 0.18s ease, box-shadow 0.22s ease;
+    }
+    .btn-gold:hover {
+      background-position: 100% 50%;
+      transform: translateY(-2px);
+      box-shadow: 0 6px 22px rgba(184,154,42,0.5);
+    }
+    .btn-gold:active { transform: translateY(0); }
+
+    /* ── HERO ─────────────────────────────────────── */
+    #hero {
+      background:
+        radial-gradient(ellipse at 65% 15%, rgba(184,154,42,0.1) 0%, transparent 55%),
+        radial-gradient(ellipse at 15% 85%, rgba(0,64,128,0.2) 0%, transparent 50%),
+        linear-gradient(150deg, #000c1a 0%, #001428 30%, #001e3d 60%, #002B5C 100%);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .geo-ring {
+      position: absolute;
+      border-radius: 50%;
+      border: 1px solid rgba(184,154,42,0.1);
+      pointer-events: none;
+      animation: pulse-ring 9s ease-in-out infinite;
+    }
+    @keyframes pulse-ring {
+      0%, 100% { opacity: 0.5; transform: scale(1); }
+      50%       { opacity: 1;   transform: scale(1.03); }
+    }
+
+    /* ── PHOTO FRAME ──────────────────────────────── */
+    .photo-frame {
+      background: linear-gradient(145deg, #002B5C, #000c1a);
+      border: 1.5px solid rgba(184,154,42,0.35);
+      box-shadow:
+        0 0 0 6px rgba(184,154,42,0.06),
+        0 0 0 14px rgba(184,154,42,0.03),
+        0 40px 100px rgba(0,0,0,0.55);
+    }
+
+    /* ── ABOUT SECTION ────────────────────────────── */
+    #about {
+      background:
+        radial-gradient(ellipse at 80% 10%, rgba(184,154,42,0.08) 0%, transparent 55%),
+        linear-gradient(160deg, #000c1a 0%, #001428 55%, #001e3d 100%);
+      position: relative;
+    }
+    .bio-accent-line {
+      width: 50px; height: 2px;
+      background: linear-gradient(90deg, var(--gold-main), transparent);
+    }
+
+    /* ── PLAN CARDS ───────────────────────────────── */
+    .plan-card {
+      background: var(--white);
+      border: 1px solid var(--slate-mid);
+      border-top: 3px solid var(--gold-main);
+      border-radius: 14px;
+      padding: 2.25rem;
+      transition: transform 0.3s ease, box-shadow 0.3s ease, border-top-color 0.3s ease;
+    }
+    .plan-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 24px 60px rgba(0,43,92,0.1);
+      border-top-color: var(--navy-main);
+    }
+    .plan-card .icon-wrap {
+      width: 54px; height: 54px;
+      background: linear-gradient(135deg, var(--navy-deep), var(--navy-main));
+      border-radius: 14px;
+      display: flex; align-items: center; justify-content: center;
+      margin-bottom: 1.5rem;
+      box-shadow: 0 6px 18px rgba(0,43,92,0.3);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+    .plan-card:hover .icon-wrap {
+      transform: scale(1.07);
+      box-shadow: 0 10px 26px rgba(0,43,92,0.42);
+    }
+
+    /* ── CONTACT SECTION ──────────────────────────── */
+    #contact { background: var(--slate-light); }
+    .form-input {
+      background: var(--white);
+      border: 1.5px solid var(--slate-border);
+      color: var(--text-dark);
+      font-family: 'DM Sans', sans-serif;
+      transition: border-color 0.22s ease, box-shadow 0.22s ease;
+    }
+    .form-input:focus {
+      outline: none;
+      border-color: var(--gold-main);
+      box-shadow: 0 0 0 3px rgba(184,154,42,0.14);
+    }
+    .form-input::placeholder { color: #8a9db0; }
+
+    /* ── SECTION LABEL ────────────────────────────── */
+    .section-label {
+      font-size: 0.7rem;
+      letter-spacing: 0.3em;
+      text-transform: uppercase;
+      font-weight: 500;
+    }
+
+    /* ── GOLD RULE ────────────────────────────────── */
+    .gold-rule {
+      display: block;
+      width: 40px; height: 2px;
+      background: var(--gold-main);
+      margin: 0 auto;
+      border-radius: 2px;
+    }
+
+    /* ── FOOTER ───────────────────────────────────── */
+    footer {
+      background: #000c1a;
+      border-top: 1px solid rgba(184,154,42,0.18);
+    }
+
+    /* ── HERO CTA ROW ─────────────────────────────── */
+    #hero-cta-row {
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+    .hero-cta-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      height: 52px;
+      padding: 0 1.75rem;
+      white-space: nowrap;
+      text-align: center;
+    }
+    @media (min-width: 768px) {
+      #hero-cta-row { flex-direction: row; align-items: stretch; }
+      .hero-cta-btn { flex: 1; height: auto; min-height: 52px; }
+    }
+
+    /* ── OFFICIAL BADGE ───────────────────────────── */
+    .official-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 5px 14px 5px 8px;
+      background: rgba(184,154,42,0.1);
+      border: 1px solid rgba(184,154,42,0.3);
+      border-radius: 100px;
+      font-size: 0.68rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: rgba(238,220,154,0.9);
+      font-weight: 500;
+    }
+    .official-badge .dot {
+      width: 6px; height: 6px;
+      border-radius: 50%;
+      background: var(--gold-main);
+      box-shadow: 0 0 6px rgba(184,154,42,0.9);
+      animation: blink 2.5s ease-in-out infinite;
+    }
+    @keyframes blink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+
+    /* ── STAT DIVIDER ─────────────────────────────── */
+    .stat-divider {
+      width: 1px; height: 40px;
+      background: linear-gradient(to bottom, transparent, rgba(255,255,255,0.15), transparent);
+    }
+
+    /* ── SEAL WATERMARK ───────────────────────────── */
+    .seal-watermark {
+      position: absolute;
+      right: -60px; bottom: -60px;
+      width: 420px; height: 420px;
+      border-radius: 50%;
+      border: 1px solid rgba(184,154,42,0.07);
+      pointer-events: none;
+      opacity: 0.6;
+    }
+    .seal-watermark::before {
+      content: '';
+      position: absolute; inset: 30px;
+      border-radius: 50%;
+      border: 1px solid rgba(184,154,42,0.09);
+    }
+    .seal-watermark::after {
+      content: '';
+      position: absolute; inset: 60px;
+      border-radius: 50%;
+      border: 1px solid rgba(184,154,42,0.12);
+    }
+
+    /* ── QUICK LINK ACTION CARDS ──────────────────── */
+    .wd-quick-card {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      padding: 1.4rem 1.5rem;
+      background: var(--white);
+      border: 1px solid var(--slate-mid);
+      border-left: 3px solid var(--navy-main);
+      text-decoration: none;
+      transition: transform 0.2s ease, box-shadow 0.2s ease,
+                  border-left-color 0.2s ease, background 0.2s ease;
+    }
+    .wd-quick-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 12px 32px rgba(0,43,92,0.1);
+      border-left-color: var(--gold-main);
+      background: var(--slate-wash);
+    }
+    .wd-qc-icon-wrap {
+      width: 44px; height: 44px;
+      flex-shrink: 0;
+      border-radius: 10px;
+      background: linear-gradient(135deg, var(--navy-deep), var(--navy-main));
+      display: flex; align-items: center; justify-content: center;
+      box-shadow: 0 4px 12px rgba(0,43,92,0.3);
+      transition: transform 0.2s ease;
+    }
+    .wd-quick-card:hover .wd-qc-icon-wrap { transform: scale(1.08); }
+    .wd-qc-icon { width: 20px; height: 20px; color: #fff; stroke-width: 1.75; }
+    .wd-qc-text { flex: 1; display: flex; flex-direction: column; gap: 2px; }
+    .wd-qc-title {
+      font-family: 'DM Sans', sans-serif;
+      font-weight: 600; font-size: 0.9rem;
+      color: var(--text-dark); line-height: 1.2;
+    }
+    .wd-qc-sub {
+      font-family: 'DM Sans', sans-serif;
+      font-weight: 300; font-size: 0.72rem;
+      color: var(--slate-500); letter-spacing: 0.02em;
+    }
+    .wd-qc-arrow {
+      width: 16px; height: 16px;
+      color: var(--slate-400); flex-shrink: 0;
+      transition: color 0.2s ease, transform 0.2s ease;
+    }
+    .wd-quick-card:hover .wd-qc-arrow {
+      color: var(--gold-main);
+      transform: translateX(3px);
+    }
+
+    /* ── EVENT CARDS ──────────────────────────────── */
+    .wd-event-card {
+      background: var(--white);
+      border: 1px solid var(--slate-mid);
+      border-radius: 12px;
+      overflow: hidden;
+      display: flex; flex-direction: column;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+    .wd-event-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 16px 40px rgba(0,43,92,0.1);
+    }
+    .wd-event-date-block {
+      background: linear-gradient(135deg, var(--navy-deep), var(--navy-main));
+      padding: 1.25rem 1.5rem;
+      display: flex; align-items: baseline; gap: 0.5rem;
+    }
+    .wd-event-month {
+      font-family: 'DM Sans', sans-serif;
+      font-weight: 300; font-size: 0.7rem;
+      letter-spacing: 0.2em; text-transform: uppercase;
+      color: rgba(255,255,255,0.65);
+    }
+    .wd-event-day {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-weight: 400; font-size: 2.5rem;
+      color: #fff; line-height: 1;
+    }
+    .wd-event-body { padding: 1.25rem 1.5rem 0.75rem; flex: 1; }
+    .wd-event-tag {
+      font-family: 'DM Sans', sans-serif;
+      font-weight: 500; font-size: 0.6rem;
+      letter-spacing: 0.22em; text-transform: uppercase;
+      color: var(--gold-main); margin-bottom: 0.5rem;
+    }
+    .wd-event-title {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-weight: 600; font-size: 1.2rem;
+      color: var(--text-dark); line-height: 1.3; margin-bottom: 0.5rem;
+    }
+    .wd-event-meta {
+      font-family: 'DM Sans', sans-serif;
+      font-weight: 300; font-size: 0.75rem;
+      color: var(--slate-500); line-height: 1.5;
+    }
+    .wd-event-learn-more {
+      display: flex; align-items: center; gap: 5px;
+      margin: 0.75rem 1.5rem 1.25rem;
+      font-family: 'DM Sans', sans-serif;
+      font-weight: 600; font-size: 0.68rem;
+      letter-spacing: 0.14em; text-transform: uppercase;
+      color: var(--navy-main); text-decoration: none;
+      width: fit-content;
+      border-bottom: 1px solid transparent;
+      transition: color 0.2s ease, border-color 0.2s ease;
+    }
+    .wd-event-learn-more:hover {
+      color: var(--gold-main);
+      border-bottom-color: var(--gold-main);
+    }
+
+    /* ── CONTACT MODAL ────────────────────────────── */
+    #modal-overlay {
+      position: fixed; inset: 0; z-index: 200;
+      background: rgba(0,10,26,0.7); backdrop-filter: blur(10px);
+      display: flex; align-items: center; justify-content: center; padding: 1.5rem;
+      opacity: 0; pointer-events: none; transition: opacity 0.3s ease;
+    }
+    #modal-overlay.open { opacity: 1; pointer-events: auto; }
+    #modal-box {
+      background: var(--white); width: 100%; max-width: 540px;
+      max-height: 90svh; overflow-y: auto;
+      box-shadow: 0 40px 100px rgba(0,0,0,0.4);
+      transform: translateY(18px);
+      transition: transform 0.35s cubic-bezier(0.22,1,0.36,1);
+      border-radius: 16px;
+    }
+    #modal-overlay.open #modal-box { transform: translateY(0); }
+
+    /* ── ISSUE MODAL ──────────────────────────────── */
+    #issue-overlay {
+      position: fixed; inset: 0; z-index: 200;
+      background: rgba(0,10,26,0.7); backdrop-filter: blur(10px);
+      display: flex; align-items: center; justify-content: center; padding: 1.5rem;
+      opacity: 0; pointer-events: none; transition: opacity 0.3s ease;
+    }
+    #issue-overlay.open { opacity: 1; pointer-events: auto; }
+    #issue-box {
+      background: var(--white); width: 100%; max-width: 500px;
+      max-height: 90svh; overflow-y: auto;
+      box-shadow: 0 40px 100px rgba(0,0,0,0.4);
+      transform: translateY(18px);
+      transition: transform 0.35s cubic-bezier(0.22,1,0.36,1);
+      border-radius: 16px;
+    }
+    #issue-overlay.open #issue-box { transform: translateY(0); }
+
+    /* Modal shared styles */
+    .modal-header-bar {
+      background: linear-gradient(135deg, #001428, #002B5C);
+      border-radius: 16px 16px 0 0; padding: 1.75rem 2rem; position: relative;
+    }
+    .modal-header-bar::before {
+      content: ''; position: absolute; top: 0; left: 0; right: 0; height: 2px;
+      background: var(--gold-main); border-radius: 16px 16px 0 0;
+    }
+    .modal-eyebrow {
+      font-family: 'DM Sans'; font-weight: 300; font-size: 0.6rem;
+      letter-spacing: 0.26em; text-transform: uppercase;
+      color: rgba(184,154,42,0.72); margin-bottom: 4px;
+    }
+    .modal-title {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.4rem; font-weight: 600; color: #fff;
+    }
+    .modal-close-btn {
+      position: absolute; top: 1.4rem; right: 1.4rem;
+      background: rgba(255,255,255,0.1); border: none; cursor: pointer;
+      width: 34px; height: 34px; border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      color: rgba(255,255,255,0.7); font-size: 1rem;
+      font-family: 'DM Sans'; transition: background 0.2s, color 0.2s;
+    }
+    .modal-close-btn:hover { background: rgba(255,255,255,0.2); color: #fff; }
+    .modal-form-body { padding: 2rem; }
+    .form-field-label {
+      display: block; font-family: 'DM Sans'; font-weight: 500;
+      font-size: 0.62rem; letter-spacing: 0.22em; text-transform: uppercase;
+      color: var(--text-dark); margin-bottom: 0.45rem;
+    }
+    .form-field-input {
+      width: 100%; background: var(--slate-light); border: 1.5px solid var(--slate-border);
+      color: var(--text-dark); font-family: 'DM Sans'; font-weight: 300; font-size: 0.875rem;
+      padding: 0.78rem 1rem; outline: none; border-radius: 6px;
+      transition: border-color 0.2s, box-shadow 0.2s; appearance: none;
+    }
+    .form-field-input:focus {
+      border-color: var(--gold-main); box-shadow: 0 0 0 3px rgba(184,154,42,0.14);
+    }
+    .form-field-input::placeholder { color: #8a9db0; }
+    .form-submit-btn {
+      width: 100%; padding: 1rem; background: var(--navy-main); color: #fff;
+      font-family: 'DM Sans'; font-weight: 700; font-size: 0.72rem;
+      letter-spacing: 0.2em; text-transform: uppercase;
+      border: none; cursor: pointer; border-radius: 6px;
+      transition: background 0.22s, transform 0.18s;
+      box-shadow: 0 4px 18px rgba(0,43,92,0.3);
+    }
+    .form-submit-btn:hover { background: var(--navy-mid); transform: translateY(-1px); }
+    .form-submit-btn:active { transform: translateY(0); }
+    .modal-success {
+      display: none; flex-direction: column; align-items: center;
+      text-align: center; padding: 3rem 2rem;
+    }
+    .modal-success.show { display: flex; }
+    .modal-success-icon {
+      width: 60px; height: 60px; border-radius: 50%;
+      background: linear-gradient(135deg, var(--navy-main), var(--navy-mid));
+      display: flex; align-items: center; justify-content: center;
+      margin-bottom: 1.25rem; box-shadow: 0 8px 24px rgba(0,43,92,0.3);
+      color: #fff; font-size: 1.4rem;
+    }
+    .modal-success-title {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.35rem; font-weight: 600; color: var(--text-dark); margin-bottom: 0.5rem;
+    }
+    .modal-success-body {
+      font-family: 'DM Sans'; font-weight: 300; font-size: 0.875rem;
+      color: var(--text-mid); max-width: 300px; line-height: 1.65;
+    }
+    .modal-success-close {
+      margin-top: 1.5rem; padding: 0.75rem 2rem;
+      background: var(--navy-main); color: #fff;
+      font-family: 'DM Sans'; font-weight: 700; font-size: 0.65rem;
+      letter-spacing: 0.18em; text-transform: uppercase;
+      border: none; cursor: pointer; border-radius: 6px;
+    }
+
+    /* ── RESPONSIVE GRIDS ─────────────────────────── */
+    @media (max-width: 768px) {
+      #quick-links [style*="grid-template-columns:repeat(3"],
+      #events [style*="grid-template-columns:repeat(3"] {
+        grid-template-columns: 1fr !important;
+      }
+    }
+    @media (min-width: 769px) and (max-width: 1024px) {
+      #events [style*="grid-template-columns:repeat(3"] {
+        grid-template-columns: repeat(2,1fr) !important;
+      }
+    }
+
+    /* ── FADE-UP ──────────────────────────────────── */
+    .fade-up {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity 0.72s cubic-bezier(0.22,1,0.36,1),
+                  transform 0.72s cubic-bezier(0.22,1,0.36,1);
+    }
+    .fade-up.visible { opacity: 1; transform: translateY(0); }
+
+    /* ── SCROLLBAR ────────────────────────────────── */
+    ::-webkit-scrollbar { width: 6px; }
+    ::-webkit-scrollbar-track { background: #000c1a; }
+    ::-webkit-scrollbar-thumb { background: #002B5C; border-radius: 3px; }
+  </style>
+</head>
+<body>
+
+  <!-- ============================================================
+       CONTACT MODAL
+  ============================================================ -->
+  <div id="modal-overlay" role="dialog" aria-modal="true">
+    <div id="modal-box">
+      <div class="modal-header-bar">
+        <p class="modal-eyebrow">Direct Line to the Mayor</p>
+        <h2 class="modal-title">Contact Mayor Moore</h2>
+        <button class="modal-close-btn" onclick="closeModal()" aria-label="Close">✕</button>
+      </div>
+      <div class="modal-form-body">
+        <form id="contact-form" onsubmit="submitContact(event)">
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:1rem;">
+            <div>
+              <label class="form-field-label">First Name</label>
+              <input type="text" class="form-field-input" placeholder="Jane" required />
+            </div>
+            <div>
+              <label class="form-field-label">Last Name</label>
+              <input type="text" class="form-field-input" placeholder="Doe" required />
+            </div>
+          </div>
+          <div style="margin-bottom:1rem;">
+            <label class="form-field-label">Email Address</label>
+            <input type="email" class="form-field-input" placeholder="jane@email.com" required />
+          </div>
+          <div style="margin-bottom:1rem;">
+            <label class="form-field-label" style="display:flex;justify-content:space-between;">
+              <span>Phone</span><span style="text-transform:none;letter-spacing:0;font-weight:300;color:var(--text-mid);">Optional</span>
+            </label>
+            <input type="tel" class="form-field-input" placeholder="(706) 468-0000" />
+          </div>
+          <div style="margin-bottom:1rem;">
+            <label class="form-field-label">Subject</label>
+            <select class="form-field-input" style="cursor:pointer;">
+              <option value="">Select a topic…</option>
+              <option>General Inquiry</option>
+              <option>City Services</option>
+              <option>Infrastructure / Roads</option>
+              <option>Zoning &amp; Permits</option>
+              <option>Public Safety</option>
+              <option>Economic Development</option>
+              <option>Community Events</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div style="margin-bottom:1.5rem;">
+            <label class="form-field-label">Your Message</label>
+            <textarea class="form-field-input" rows="4" placeholder="Share your thoughts or concerns with Mayor Moore's office…" style="resize:none;" required></textarea>
+          </div>
+          <button type="submit" class="form-submit-btn">Send Message to Mayor's Office</button>
+          <p style="font-family:'DM Sans';font-weight:300;font-size:0.65rem;color:var(--text-mid);text-align:center;margin-top:0.75rem;">Your information is kept strictly confidential.</p>
+        </form>
+        <div id="modal-success" class="modal-success">
+          <div class="modal-success-icon">✓</div>
+          <h3 class="modal-success-title">Message Delivered</h3>
+          <p class="modal-success-body">Mayor Moore's office will respond within 1–2 business days. Thank you for reaching out to City Hall.</p>
+          <button class="modal-success-close" onclick="closeModal()">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ============================================================
+       REPORT AN ISSUE MODAL
+  ============================================================ -->
+  <div id="issue-overlay" role="dialog" aria-modal="true">
+    <div id="issue-box">
+      <div class="modal-header-bar">
+        <p class="modal-eyebrow">Public Works Department</p>
+        <h2 class="modal-title">Report a City Issue</h2>
+        <button class="modal-close-btn" onclick="closeIssue()" aria-label="Close">✕</button>
+      </div>
+      <div class="modal-form-body">
+        <form id="issue-form" onsubmit="submitIssue(event)">
+          <div style="margin-bottom:1rem;">
+            <label class="form-field-label">Issue Type</label>
+            <select class="form-field-input" style="cursor:pointer;" required>
+              <option value="">Select issue type…</option>
+              <option>Pothole / Road Damage</option>
+              <option>Broken Street Light</option>
+              <option>Water Leak / Sewer Problem</option>
+              <option>Fallen Tree or Debris</option>
+              <option>Illegal Dumping</option>
+              <option>Park Maintenance</option>
+              <option>Sidewalk Damage</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div style="margin-bottom:1rem;">
+            <label class="form-field-label">Location or Address</label>
+            <input type="text" class="form-field-input" placeholder="e.g., 123 W Washington St, Wadley" required />
+          </div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:1rem;">
+            <div>
+              <label class="form-field-label" style="display:flex;justify-content:space-between;"><span>Your Name</span><span style="text-transform:none;letter-spacing:0;font-weight:300;color:var(--text-mid);">Optional</span></label>
+              <input type="text" class="form-field-input" placeholder="Jane Doe" />
+            </div>
+            <div>
+              <label class="form-field-label" style="display:flex;justify-content:space-between;"><span>Email</span><span style="text-transform:none;letter-spacing:0;font-weight:300;color:var(--text-mid);">Optional</span></label>
+              <input type="email" class="form-field-input" placeholder="jane@email.com" />
+            </div>
+          </div>
+          <div style="margin-bottom:1.5rem;">
+            <label class="form-field-label">Description</label>
+            <textarea class="form-field-input" rows="3" placeholder="Describe the issue in as much detail as possible…" style="resize:none;"></textarea>
+          </div>
+          <button type="submit" class="form-submit-btn">Submit Report</button>
+        </form>
+        <div id="issue-success" class="modal-success">
+          <div class="modal-success-icon">✓</div>
+          <h3 class="modal-success-title">Report Received</h3>
+          <p class="modal-success-body">The City of Wadley Public Works team has been notified and will respond promptly.</p>
+          <button class="modal-success-close" onclick="closeIssue()">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ============================================================
+       NAVIGATION
+  ============================================================ -->
+  <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 px-6 py-5"
+       style="background: transparent;">
+    <div class="max-w-6xl mx-auto flex items-center justify-between gap-4">
+
+      <a href="#" class="flex flex-col leading-none flex-shrink-0">
+        <span class="font-display text-lg font-semibold text-white tracking-wide leading-tight">Mayor Harold Moore</span>
+        <span style="font-size:0.6rem; letter-spacing:0.22em;" class="uppercase text-navy-200 wd-0.5">Official Digital Office · Wadley, GA</span>
+      </a>
+
+      <ul class="hidden lg:flex items-center gap-7">
+        <li><a href="#plan"    class="nav-link">Strategic Vision</a></li>
+        <li><a href="#about"   class="nav-link">About</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li><a href="#contact" class="btn-ghost px-4 py-2 rounded-sm">Get Involved</a></li>
+        <li>
+          <button onclick="openModal()" class="btn-gold px-5 py-2.5 rounded-sm flex items-center gap-2">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M11.48 3.499a.562.562 0 011.04 0l2.125 5.111a.563.563 0 00.475.345l5.518.442c.499.04.701.663.321.988l-4.204 3.602a.563.563 0 00-.182.557l1.285 5.385a.562.562 0 01-.84.61l-4.725-2.885a.563.563 0 00-.586 0L6.982 20.54a.562.562 0 01-.84-.61l1.285-5.386a.562.562 0 00-.182-.557l-4.204-3.602a.562.562 0 01.321-.988l5.518-.442a.563.563 0 00.475-.345L11.48 3.5z" />
+            </svg>
+            Support the Vision
+          </button>
+        </li>
+      </ul>
+
+      <button id="menu-btn" class="lg:hidden flex flex-col gap-1.5 p-2" aria-label="Open menu">
+        <span class="block w-6 h-0.5 bg-white"></span>
+        <span class="block w-6 h-0.5 bg-white"></span>
+        <span class="block w-4 h-0.5 bg-white"></span>
+      </button>
+    </div>
+
+    <div id="mobile-menu" class="hidden lg:hidden wd-4 pb-4 border-t border-white/10">
+      <ul class="flex flex-col gap-4 pt-4 px-2">
+        <li><a href="#plan"    class="text-sm text-cream-300 hover:text-white block" onclick="closeMobileMenu()">Strategic Vision</a></li>
+        <li><a href="#about"   class="text-sm text-cream-300 hover:text-white block" onclick="closeMobileMenu()">About</a></li>
+        <li><a href="#contact" class="text-sm text-cream-300 hover:text-white block" onclick="closeMobileMenu()">Contact</a></li>
+        <li><a href="#contact" class="btn-ghost inline-block px-5 py-2.5 rounded-sm" onclick="closeMobileMenu()">Get Involved</a></li>
+        <li><button onclick="openModal();closeMobileMenu();" class="btn-gold inline-flex items-center gap-2 px-5 py-2.5 rounded-sm">★ Contact the Mayor</button></li>
+      </ul>
+    </div>
+  </nav>
+
+
+  <!-- ============================================================
+       HERO
+  ============================================================ -->
+  <section id="hero" class="noise relative min-h-screen flex items-center pt-28 pb-20 px-6">
+
+    <div class="geo-ring" style="width:700px;height:700px;top:-200px;right:-200px;animation-delay:0s;"></div>
+    <div class="geo-ring" style="width:420px;height:420px;top:-80px;right:-80px;animation-delay:2.5s;border-color:rgba(184,154,42,0.07);"></div>
+    <div class="geo-ring" style="width:220px;height:220px;bottom:80px;left:-60px;animation-delay:5s;"></div>
+    <div class="absolute inset-0 pointer-events-none z-0"
+         style="background: linear-gradient(115deg, transparent 55%, rgba(0,43,92,0.12) 55%, transparent 65%);"></div>
+    <div class="seal-watermark hidden md:block"></div>
+
+    <div class="relative z-10 max-w-6xl mx-auto w-full">
+      <div class="grid md:grid-cols-2 gap-12 lg:gap-20 items-center">
+
+        <!-- Text -->
+        <div class="order-2 md:order-1">
+
+          <div class="mb-7 fade-up" style="transition-delay:0.05s">
+            <span class="official-badge">
+              <span class="dot"></span>
+              Georgia City of Excellence · Official Digital Office
+            </span>
+          </div>
+
+          <h1 class="font-display text-4xl sm:text-5xl lg:text-[3.4rem] font-light text-white leading-[1.08] mb-4 fade-up"
+              style="transition-delay:0.15s">
+            The Official Digital<br/>
+            Office of Mayor<br/>
+            <em class="font-bold not-italic"
+                style="color:var(--gold-main); text-shadow: 0 0 40px rgba(184,154,42,0.3);">
+              Harold Moore
+            </em>
+          </h1>
+
+          <p class="font-display text-xl sm:text-2xl font-light italic mb-7 fade-up"
+             style="transition-delay:0.22s; color: rgba(238,220,154,0.85);">
+            Modernizing Resident Access &amp; Transparency.
+          </p>
+
+          <p class="text-sm font-light leading-relaxed max-w-md mb-10 fade-up"
+             style="transition-delay:0.28s; color: rgba(210,218,212,0.78);">
+            Mayor Moore is committed to transparent leadership, community investment, and making city services modern and accessible for every resident of Wadley — Jefferson County's proud seat of government since 1809.
+          </p>
+
+          <div class="fade-up" style="transition-delay:0.35s">
+            <div id="hero-cta-row">
+              <button onclick="openModal()" class="btn-green hero-cta-btn rounded-sm">
+                Contact Mayor Moore
+              </button>
+              <button onclick="openIssue()" class="btn-gold hero-cta-btn rounded-sm">
+                <svg xmlns="http://www.w3.org/2000/svg" style="width:16px;height:16px;flex-shrink:0;" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v3.75m-9.303 3.376c-.866 1.5.217 3.374 1.948 3.374h14.71c1.73 0 2.813-1.874 1.948-3.374L13.949 3.378c-.866-1.5-3.032-1.5-3.898 0L2.697 16.126zM12 15.75h.007v.008H12v-.008z" />
+                </svg>
+                Report a City Issue
+              </button>
+              <a href="#about" class="btn-ghost hero-cta-btn rounded-sm">
+                Meet the Mayor
+              </a>
+            </div>
+          </div>
+
+          <div class="wd-12 pt-8 fade-up"
+               style="transition-delay:0.45s; border-top: 1px solid rgba(255,255,255,0.08);">
+            <div class="flex items-center gap-8">
+              <div>
+                <div class="font-display text-3xl font-light text-white">1809</div>
+                <div class="text-xs tracking-widest uppercase wd-0.5" style="color:rgba(184,154,42,0.5);">Est.</div>
+              </div>
+              <div class="stat-divider"></div>
+              <div>
+                <div class="font-display text-3xl font-light text-white">24/7</div>
+                <div class="text-xs tracking-widest uppercase wd-0.5" style="color:rgba(184,154,42,0.5);">City Access</div>
+              </div>
+              <div class="stat-divider"></div>
+              <div>
+                <div class="font-display text-3xl font-light text-white">GMA</div>
+                <div class="text-xs tracking-widest uppercase wd-0.5" style="color:rgba(184,154,42,0.5);">City of Excellence</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Photo -->
+        <div class="order-1 md:order-2 flex justify-center md:justify-end fade-up" style="transition-delay:0.2s">
+          <div class="photo-frame rounded-2xl w-72 h-96 sm:w-80 sm:h-[460px] flex flex-col items-center justify-center relative overflow-hidden">
+            <!-- ── REPLACE with actual photo:
+                 <img src="images/mayor-harold-moore.jpg" alt="Mayor Harold Moore"
+                      class="w-full h-full object-cover object-top" />
+            ── -->
+            <div class="flex flex-col items-center gap-3" style="opacity:0.3;">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-16 h-16" style="color:rgba(184,154,42,0.7);" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="0.8">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 6a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0zM4.501 20.118a7.5 7.5 0 0114.998 0A17.933 17.933 0 0112 21.75c-2.676 0-5.216-.584-7.499-1.632z" />
+              </svg>
+              <span style="color:rgba(184,154,42,0.6); font-size:0.65rem; letter-spacing:0.2em;" class="uppercase">Official Photo</span>
+            </div>
+            <div class="absolute bottom-0 left-0 right-0 h-28"
+                 style="background: linear-gradient(to top, rgba(0,10,26,0.92), transparent);"></div>
+            <div class="absolute bottom-5 left-0 right-0 text-center px-4">
+              <div class="font-display text-white text-base font-light">Harold Moore</div>
+              <div style="font-size:0.6rem; letter-spacing:0.2em; color:rgba(184,154,42,0.65);" class="uppercase wd-1">Mayor · Wadley, Georgia</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="absolute bottom-0 left-0 right-0 h-20 z-10"
+         style="background: linear-gradient(to top, var(--white), transparent);"></div>
+  </section>
+
+
+  <!-- ============================================================
+       QUICK LINKS GRID
+  ============================================================ -->
+  <section id="quick-links" style="background:var(--white); border-bottom:1px solid var(--slate-mid); padding:3.5rem 1.5rem;">
+    <div class="max-w-6xl mx-auto">
+
+      <p style="font-size:0.65rem; letter-spacing:0.28em; text-transform:uppercase; font-weight:500; color:var(--navy-main); text-align:center; margin-bottom:2rem; font-family:'DM Sans',sans-serif;">City Services</p>
+
+      <div style="display:grid; grid-template-columns:repeat(3,1fr); gap:1.25rem;">
+
+        <!-- Pay Utilities -->
+        <a href="#" target="_blank" rel="noopener" class="wd-quick-card fade-up" style="transition-delay:0.05s">
+          <div class="wd-qc-icon-wrap"><i data-lucide="credit-card" class="wd-qc-icon"></i></div>
+          <div class="wd-qc-text">
+            <span class="wd-qc-title">Pay Utilities</span>
+            <span class="wd-qc-sub">Online payment portal</span>
+          </div>
+          <i data-lucide="arrow-right" class="wd-qc-arrow"></i>
+        </a>
+
+        <!-- Community Calendar -->
+        <a href="#events" class="wd-quick-card fade-up" style="transition-delay:0.12s">
+          <div class="wd-qc-icon-wrap"><i data-lucide="calendar-days" class="wd-qc-icon"></i></div>
+          <div class="wd-qc-text">
+            <span class="wd-qc-title">Community Calendar</span>
+            <span class="wd-qc-sub">Events, meetings &amp; more</span>
+          </div>
+          <i data-lucide="arrow-right" class="wd-qc-arrow"></i>
+        </a>
+
+        <!-- Contact City Hall -->
+        <button onclick="openModal()" class="wd-quick-card fade-up" style="transition-delay:0.19s;text-align:left;cursor:pointer;border:none;">
+          <div class="wd-qc-icon-wrap"><i data-lucide="landmark" class="wd-qc-icon"></i></div>
+          <div class="wd-qc-text">
+            <span class="wd-qc-title">Contact City Hall</span>
+            <span class="wd-qc-sub">Send a message to the Mayor</span>
+          </div>
+          <i data-lucide="arrow-right" class="wd-qc-arrow"></i>
+        </button>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       EVENTS SECTION
+  ============================================================ -->
+  <section id="events" style="background:var(--slate-light); padding:5rem 1.5rem;">
+    <div class="max-w-6xl mx-auto">
+
+      <div class="text-center fade-up" style="margin-bottom:3rem;">
+        <p class="section-label mb-3" style="color:var(--navy-main);">What's Happening</p>
+        <span class="gold-rule mb-5 block"></span>
+        <h2 class="font-display" style="font-size:clamp(2rem,4vw,2.75rem); font-weight:300; color:var(--text-dark); line-height:1.15;">
+          Upcoming in <em class="font-semibold" style="color:var(--navy-main);">Wadley</em>
+        </h2>
+      </div>
+
+      <div style="display:grid; grid-template-columns:repeat(3,1fr); gap:1.25rem;">
+
+        <!-- ── EDIT: Replace with real Wadley event details ── -->
+
+        <div class="wd-event-card fade-up" style="transition-delay:0.08s">
+          <div class="wd-event-date-block">
+            <span class="wd-event-month">Jul</span>
+            <span class="wd-event-day">08</span>
+          </div>
+          <div class="wd-event-body">
+            <p class="wd-event-tag">City Council</p>
+            <h3 class="wd-event-title">Wadley City Council Regular Meeting</h3>
+            <p class="wd-event-meta">6:00 PM · Wadley City Hall</p>
+          </div>
+          <a href="#" class="wd-event-learn-more">Learn More <i data-lucide="chevron-right" style="width:13px;height:13px;display:inline;"></i></a>
+        </div>
+
+        <div class="wd-event-card fade-up" style="transition-delay:0.16s">
+          <div class="wd-event-date-block">
+            <span class="wd-event-month">Jul</span>
+            <span class="wd-event-day">20</span>
+          </div>
+          <div class="wd-event-body">
+            <p class="wd-event-tag">Community</p>
+            <h3 class="wd-event-title">Jefferson County Farmers Market</h3>
+            <p class="wd-event-meta">8:00 AM · Downtown Wadley Square</p>
+          </div>
+          <a href="#" class="wd-event-learn-more">Learn More <i data-lucide="chevron-right" style="width:13px;height:13px;display:inline;"></i></a>
+        </div>
+
+        <div class="wd-event-card fade-up" style="transition-delay:0.24s">
+          <div class="wd-event-date-block">
+            <span class="wd-event-month">Aug</span>
+            <span class="wd-event-day">05</span>
+          </div>
+          <div class="wd-event-body">
+            <p class="wd-event-tag">Public Works</p>
+            <h3 class="wd-event-title">Infrastructure Town Hall Meeting</h3>
+            <p class="wd-event-meta">6:30 PM · Jefferson County Community Center</p>
+          </div>
+          <a href="#" class="wd-event-learn-more">Learn More <i data-lucide="chevron-right" style="width:13px;height:13px;display:inline;"></i></a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       STRATEGIC VISION
+  ============================================================ -->
+  <section id="plan" style="background:var(--white); padding:6rem 1.5rem;">
+    <div class="max-w-6xl mx-auto">
+
+      <div class="text-center mb-16 fade-up">
+        <p class="section-label mb-3" style="color:var(--navy-main);">A Clear Agenda for Wadley</p>
+        <span class="gold-rule mb-5 block"></span>
+        <h2 class="font-display text-4xl sm:text-5xl font-light mb-5" style="color:var(--text-dark);">
+          The <em class="font-semibold" style="color:var(--navy-main);">Strategic Vision</em>
+        </h2>
+        <p class="text-sm font-light leading-relaxed max-w-xl mx-auto" style="color:var(--slate-500);">
+          Three focused pillars — each one honoring Wadley's legacy as a Georgia City of Excellence while building a stronger, more connected, and more accessible city for every resident of Jefferson County.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6 lg:gap-8">
+
+        <div class="plan-card fade-up" style="transition-delay:0.1s">
+          <div class="icon-wrap">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 21v-8.25M15.75 21v-8.25M8.25 21v-8.25M3 9l9-6 9 6m-1.5 12V10.332A48.36 48.36 0 0012 9.75c-2.551 0-5.056.2-7.5.582V21M3 21h18M12 6.75h.008v.008H12V6.75z" />
+            </svg>
+          </div>
+          <h3 class="font-display text-2xl font-semibold mb-2" style="color:var(--text-dark);">Heritage &amp; Community</h3>
+          <p class="text-xs tracking-widest uppercase mb-4 font-medium" style="color:var(--gold-main); letter-spacing:0.15em;">Pillar One</p>
+          <p class="text-sm leading-relaxed font-light" style="color:var(--slate-500);">
+            As Jefferson County's seat of government since 1809 and a certified Georgia City of Excellence, Wadley carries a proud legacy. Mayor Moore is committed to preserving this heritage while investing in the parks, events, and public spaces that bring the community together.
+          </p>
+        </div>
+
+        <div class="plan-card fade-up" style="transition-delay:0.2s">
+          <div class="icon-wrap">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 21v-7.5a.75.75 0 01.75-.75h3a.75.75 0 01.75.75V21m-4.5 0H2.36m11.14 0H18m0 0h3.64m-1.39 0V9.349m-16.5 11.65V9.35m0 0a3.001 3.001 0 003.75-.615A2.993 2.993 0 009.75 9.75c.896 0 1.7-.393 2.25-1.016a2.993 2.993 0 002.25 1.016c.896 0 1.7-.393 2.25-1.015a3.001 3.001 0 003.75.614m-16.5 0a3.004 3.004 0 01-.621-4.72L4.318 3.44A1.5 1.5 0 015.378 3h13.243a1.5 1.5 0 011.06.44l1.19 1.189a3 3 0 01-.621 4.72m-13.5 8.65h3.75a.75.75 0 00.75-.75V13.5a.75.75 0 00-.75-.75H6.75a.75.75 0 00-.75.75v3.75c0 .415.336.75.75.75z" />
+            </svg>
+          </div>
+          <h3 class="font-display text-2xl font-semibold mb-2" style="color:var(--text-dark);">Economic Development</h3>
+          <p class="text-xs tracking-widest uppercase mb-4 font-medium" style="color:var(--gold-main); letter-spacing:0.15em;">Pillar Two</p>
+          <p class="text-sm leading-relaxed font-light" style="color:var(--slate-500);">
+            Building a stronger Wadley means creating conditions where downtown businesses can grow and new employers want to invest in Jefferson County. Mayor Moore is dedicated to reducing barriers, supporting local entrepreneurs, and positioning Wadley for sustainable growth.
+          </p>
+        </div>
+
+        <div class="plan-card fade-up" style="transition-delay:0.3s">
+          <div class="icon-wrap">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 14.25v-2.625a3.375 3.375 0 00-3.375-3.375h-1.5A1.125 1.125 0 0113.5 7.125v-1.5a3.375 3.375 0 00-3.375-3.375H8.25m2.25 0H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 00-9-9z" />
+            </svg>
+          </div>
+          <h3 class="font-display text-2xl font-semibold mb-2" style="color:var(--text-dark);">Transparent Governance</h3>
+          <p class="text-xs tracking-widest uppercase mb-4 font-medium" style="color:var(--gold-main); letter-spacing:0.15em;">Pillar Three</p>
+          <p class="text-sm leading-relaxed font-light" style="color:var(--slate-500);">
+            Every Wadley resident deserves to know how their city is run. Mayor Moore is committed to open records, accessible council minutes, clear budget reporting, and a digital office that makes city government genuinely easy to navigate for everyone.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       ABOUT THE MAYOR
+  ============================================================ -->
+  <section id="about" class="py-24 px-6 relative overflow-hidden noise">
+
+    <div class="absolute top-0 right-0 pointer-events-none"
+         style="width:500px;height:500px;background:radial-gradient(ellipse, rgba(184,154,42,0.08) 0%, transparent 70%);transform:translate(30%,-30%);"></div>
+
+    <div class="relative z-10 max-w-6xl mx-auto">
+      <div class="grid md:grid-cols-12 gap-12 items-start">
+
+        <!-- Portrait + name plate -->
+        <div class="md:col-span-4 fade-up">
+          <div class="photo-frame rounded-2xl w-full aspect-[3/4] flex flex-col items-center justify-center relative overflow-hidden mb-6">
+            <!-- ── REPLACE with:
+                 <img src="images/mayor-harold-moore-about.jpg" alt="Mayor Harold Moore"
+                      class="w-full h-full object-cover object-top" />
+            ── -->
+            <div class="flex flex-col items-center gap-3" style="opacity:0.3;">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-16 h-16" style="color:rgba(184,154,42,0.7);" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="0.8">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 6a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0zM4.501 20.118a7.5 7.5 0 0114.998 0A17.933 17.933 0 0112 21.75c-2.676 0-5.216-.584-7.499-1.632z" />
+              </svg>
+              <span style="color:rgba(184,154,42,0.6);font-size:0.65rem;letter-spacing:0.2em;" class="uppercase">Official Photo</span>
+            </div>
+            <div class="absolute bottom-0 left-0 right-0 h-28"
+                 style="background: linear-gradient(to top, rgba(0,10,26,0.92), transparent);"></div>
+          </div>
+
+          <div style="background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.1);border-radius:12px;" class="p-5 backdrop-blur-sm">
+            <div class="bio-accent-line mb-3"></div>
+            <p style="font-size:0.65rem;letter-spacing:0.25em;color:rgba(184,154,42,0.62);" class="uppercase mb-1">Mayor · Wadley, Georgia</p>
+            <h3 class="font-display text-2xl text-white font-semibold">Harold Moore</h3>
+            <div class="flex flex-wrap gap-2 wd-4">
+              <span style="font-size:0.62rem;letter-spacing:0.12em;color:rgba(184,154,42,0.65);border:1px solid rgba(184,154,42,0.2);border-radius:100px;padding:3px 10px;" class="uppercase">Wadley Native</span>
+              <span style="font-size:0.62rem;letter-spacing:0.12em;color:rgba(170,200,240,0.62);border:1px solid rgba(170,200,240,0.18);border-radius:100px;padding:3px 10px;" class="uppercase">Public Servant</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bio text -->
+        <div class="md:col-span-8 fade-up" style="transition-delay:0.15s">
+          <p class="section-label mb-4" style="color:rgba(184,154,42,0.65);">About Mayor Moore</p>
+          <h2 class="font-display text-4xl sm:text-5xl text-white font-light leading-tight mb-8">
+            Rooted in Wadley.<br/>
+            <em class="font-bold" style="color:var(--gold-main);">Committed to Its Future.</em>
+          </h2>
+
+          <!-- ── EDIT: Replace with Mayor Moore's actual biography ── -->
+          <div class="space-y-5 text-sm font-light leading-relaxed" style="color:rgba(210,218,212,0.8);">
+            <p>
+              Mayor Harold Moore leads the City of Wadley, Georgia with a deep sense of responsibility to the community she serves. As Jefferson County's proud seat of government — a Georgia City of Excellence — Wadley deserves leadership that matches its legacy, and Mayor Moore brings exactly that.
+            </p>
+            <p>
+              With a background in [insert field — e.g., public administration, education, community development], Mayor Moore is committed to the simple belief that local government should work visibly and honestly for every resident. Her approach to city leadership is defined by accessibility, transparency, and genuine responsiveness.
+            </p>
+            <p>
+              From modernizing city services and investing in Wadley's downtown economy to ensuring every family has a safe, connected neighborhood, Mayor Moore's vision is both ambitious and grounded — built on the foundation of a community that has been doing extraordinary things since 1809.
+            </p>
+            <p>
+              She believes that the best city government is one that residents barely notice — because it simply works, every time, for everyone in Jefferson County.
+            </p>
+          </div>
+
+          <div class="wd-10 flex flex-wrap gap-3">
+            <button onclick="openModal()" class="btn-green px-6 py-3 rounded-sm">Contact the Mayor</button>
+            <button onclick="openModal()" class="btn-gold px-6 py-3 rounded-sm flex items-center gap-2">★ Support the Vision</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       CONTACT
+  ============================================================ -->
+  <section id="contact" style="background:var(--slate-light); padding:6rem 1.5rem;">
+    <div class="max-w-2xl mx-auto">
+
+      <div class="text-center mb-12 fade-up">
+        <p class="section-label mb-3" style="color:var(--navy-main);">We Are Listening</p>
+        <span class="gold-rule mb-5 block"></span>
+        <h2 class="font-display text-4xl sm:text-5xl font-light mb-5" style="color:var(--text-dark);">
+          Get in <em class="font-semibold" style="color:var(--navy-main);">Touch</em>
+        </h2>
+        <p class="text-sm font-light leading-relaxed" style="color:var(--slate-500);">
+          Whether you have a question, a concern, or an idea for Wadley — Mayor Moore's office is always ready to hear from you.
+        </p>
+      </div>
+
+      <!-- Inline contact form (same fields as modal, styled for the page) -->
+      <div class="fade-up" style="transition-delay:0.1s;background:var(--white);border-radius:16px;padding:2.5rem;box-shadow:0 8px 40px rgba(0,43,92,0.08);border:1px solid var(--slate-mid);">
+        <form id="page-contact-form" onsubmit="submitPageContact(event)">
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:1rem;">
+            <div>
+              <label class="form-field-label" style="display:block;font-family:'DM Sans';font-weight:500;font-size:0.62rem;letter-spacing:0.22em;text-transform:uppercase;color:var(--text-dark);margin-bottom:0.45rem;">First Name</label>
+              <input type="text" class="form-input w-full rounded-lg px-4 py-3 text-sm" placeholder="Jane" required />
+            </div>
+            <div>
+              <label class="form-field-label" style="display:block;font-family:'DM Sans';font-weight:500;font-size:0.62rem;letter-spacing:0.22em;text-transform:uppercase;color:var(--text-dark);margin-bottom:0.45rem;">Last Name</label>
+              <input type="text" class="form-input w-full rounded-lg px-4 py-3 text-sm" placeholder="Doe" required />
+            </div>
+          </div>
+          <div style="margin-bottom:1rem;">
+            <label style="display:block;font-family:'DM Sans';font-weight:500;font-size:0.62rem;letter-spacing:0.22em;text-transform:uppercase;color:var(--text-dark);margin-bottom:0.45rem;">Email Address</label>
+            <input type="email" class="form-input w-full rounded-lg px-4 py-3 text-sm" placeholder="jane@email.com" required />
+          </div>
+          <div style="margin-bottom:1rem;">
+            <label style="display:block;font-family:'DM Sans';font-weight:500;font-size:0.62rem;letter-spacing:0.22em;text-transform:uppercase;color:var(--text-dark);margin-bottom:0.45rem;">
+              Phone <span style="text-transform:none;letter-spacing:0;font-weight:300;font-size:0.75rem;color:var(--slate-500);">(optional)</span>
+            </label>
+            <input type="tel" class="form-input w-full rounded-lg px-4 py-3 text-sm" placeholder="(706) 468-0000" />
+          </div>
+          <div style="margin-bottom:1rem;">
+            <label style="display:block;font-family:'DM Sans';font-weight:500;font-size:0.62rem;letter-spacing:0.22em;text-transform:uppercase;color:var(--text-dark);margin-bottom:0.45rem;">Subject</label>
+            <select class="form-input w-full rounded-lg px-4 py-3 text-sm" style="cursor:pointer;appearance:none;">
+              <option value="">Select a topic…</option>
+              <option>General Inquiry</option>
+              <option>City Services</option>
+              <option>Infrastructure / Roads</option>
+              <option>Zoning &amp; Permits</option>
+              <option>Public Safety</option>
+              <option>Economic Development</option>
+              <option>Community Events</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div style="margin-bottom:1.75rem;">
+            <label style="display:block;font-family:'DM Sans';font-weight:500;font-size:0.62rem;letter-spacing:0.22em;text-transform:uppercase;color:var(--text-dark);margin-bottom:0.45rem;">Your Message</label>
+            <textarea class="form-input w-full rounded-lg px-4 py-3 text-sm" rows="5" placeholder="Share your thoughts, concerns, or ideas for Wadley…" style="resize:none;" required></textarea>
+          </div>
+          <button type="submit" class="btn-green w-full py-4 rounded-lg text-sm">
+            Send Message to Mayor's Office
+          </button>
+          <p style="font-family:'DM Sans';font-weight:300;font-size:0.65rem;color:var(--slate-500);text-align:center;margin-top:0.85rem;">Your information is kept confidential and used solely to respond to your inquiry.</p>
+        </form>
+
+        <!-- Page form success state -->
+        <div id="page-contact-success" style="display:none;flex-direction:column;align-items:center;text-align:center;padding:2rem 0;">
+          <div style="width:60px;height:60px;border-radius:50%;background:linear-gradient(135deg,var(--navy-main),var(--navy-mid));display:flex;align-items:center;justify-content:center;margin-bottom:1.25rem;color:#fff;font-size:1.4rem;">✓</div>
+          <h3 class="font-display text-2xl" style="color:var(--text-dark);margin-bottom:0.5rem;">Message Delivered</h3>
+          <p style="font-family:'DM Sans';font-weight:300;font-size:0.875rem;color:var(--slate-500);max-width:300px;line-height:1.65;">Mayor Moore's office will respond within 1–2 business days. Thank you for reaching out.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer class="py-12 px-6">
+    <div class="max-w-6xl mx-auto">
+
+      <div class="flex flex-col md:flex-row items-center justify-between gap-6 pb-8 mb-8"
+           style="border-bottom:1px solid rgba(255,255,255,0.07);">
+        <div class="text-center md:text-left">
+          <span class="font-display text-xl text-white font-semibold tracking-wide">Mayor Harold Moore</span>
+          <p class="text-xs tracking-wider wd-1" style="color:rgba(184,154,42,0.38);">Official Digital Office · Wadley, Georgia</p>
+          <p class="text-xs wd-0.5" style="color:rgba(255,255,255,0.22);letter-spacing:0.06em;">101 N Main St, Wadley, GA 30477 · (478) 252-9461</p>
+        </div>
+
+        <ul class="flex flex-wrap items-center justify-center gap-6">
+          <li><a href="#plan"    class="nav-link" style="font-size:0.7rem;">Strategic Vision</a></li>
+          <li><a href="#about"   class="nav-link" style="font-size:0.7rem;">About</a></li>
+          <li><a href="#contact" class="nav-link" style="font-size:0.7rem;">Contact</a></li>
+          <li>
+            <button onclick="openModal()" class="text-xs uppercase tracking-widest font-semibold"
+               style="color:var(--gold-main);background:none;border:none;cursor:pointer;transition:color 0.2s;"
+               onmouseover="this.style.color='var(--gold-light)'"
+               onmouseout="this.style.color='var(--gold-main)'">★ Support the Vision</button>
+          </li>
+        </ul>
+      </div>
+
+      <!-- SSL badges -->
+      <div class="flex justify-center gap-4 mb-6 flex-wrap">
+        <div style="display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.1);border-radius:100px;padding:0.45rem 0.9rem;">
+          <div style="width:5px;height:5px;border-radius:50%;background:var(--gold-main);"></div>
+          <span style="font-family:'DM Sans';font-weight:400;font-size:0.58rem;letter-spacing:0.18em;text-transform:uppercase;color:rgba(255,255,255,0.38);">SSL Secure Infrastructure</span>
+        </div>
+        <div style="display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.1);border-radius:100px;padding:0.45rem 0.9rem;">
+          <div style="width:5px;height:5px;border-radius:50%;background:var(--gold-main);"></div>
+          <span style="font-family:'DM Sans';font-weight:400;font-size:0.58rem;letter-spacing:0.18em;text-transform:uppercase;color:rgba(255,255,255,0.38);">GMA City of Excellence</span>
+        </div>
+        <div style="display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.1);border-radius:100px;padding:0.45rem 0.9rem;">
+          <div style="width:5px;height:5px;border-radius:50%;background:var(--gold-main);"></div>
+          <span style="font-family:'DM Sans';font-weight:400;font-size:0.58rem;letter-spacing:0.18em;text-transform:uppercase;color:rgba(255,255,255,0.38);">Mobile Optimized</span>
+        </div>
+      </div>
+
+      <div class="text-center">
+        <p class="text-xs leading-relaxed font-light" style="color:rgba(160,170,150,0.45);">
+          Official Prototype Designed by <span style="color:rgba(184,154,42,0.5);font-weight:500;">Matthew Janci</span> &nbsp;|&nbsp; City of Wadley, Georgia &nbsp;|&nbsp; &copy; 2025
+        </p>
+      </div>
+
+    </div>
+  </footer>
+
+
+  <!-- ============================================================
+       JAVASCRIPT
+  ============================================================ -->
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"
+          onload="lucide.createIcons()"></script>
+
+  <script>
+    /* ── Nav scroll ── */
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('scrolled', window.scrollY > 60);
+    }, { passive: true });
+
+    /* ── Mobile menu ── */
+    const menuBtn    = document.getElementById('menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    menuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+    function closeMobileMenu() { mobileMenu.classList.add('hidden'); }
+
+    /* ── Contact modal ── */
+    function openModal() {
+      document.getElementById('modal-overlay').classList.add('open');
+      document.body.style.overflow = 'hidden';
+    }
+    function closeModal() {
+      document.getElementById('modal-overlay').classList.remove('open');
+      document.body.style.overflow = '';
+      setTimeout(() => {
+        document.getElementById('contact-form').style.display = 'block';
+        document.getElementById('modal-success').classList.remove('show');
+        document.getElementById('contact-form').reset();
+      }, 350);
+    }
+    function submitContact(e) {
+      e.preventDefault();
+      document.getElementById('contact-form').style.display = 'none';
+      document.getElementById('modal-success').classList.add('show');
+    }
+    document.getElementById('modal-overlay').addEventListener('click', function(e) {
+      if (e.target === this) closeModal();
+    });
+
+    /* ── Issue modal ── */
+    function openIssue() {
+      document.getElementById('issue-overlay').classList.add('open');
+      document.body.style.overflow = 'hidden';
+    }
+    function closeIssue() {
+      document.getElementById('issue-overlay').classList.remove('open');
+      document.body.style.overflow = '';
+      setTimeout(() => {
+        document.getElementById('issue-form').style.display = 'block';
+        document.getElementById('issue-success').classList.remove('show');
+        document.getElementById('issue-form').reset();
+      }, 350);
+    }
+    function submitIssue(e) {
+      e.preventDefault();
+      document.getElementById('issue-form').style.display = 'none';
+      document.getElementById('issue-success').classList.add('show');
+    }
+    document.getElementById('issue-overlay').addEventListener('click', function(e) {
+      if (e.target === this) closeIssue();
+    });
+
+    /* ── Page contact form ── */
+    function submitPageContact(e) {
+      e.preventDefault();
+      document.getElementById('page-contact-form').style.display = 'none';
+      const s = document.getElementById('page-contact-success');
+      s.style.display = 'flex';
+    }
+
+    /* ── Keyboard close ── */
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape') { closeModal(); closeIssue(); }
+    });
+
+    /* ── Fade-up observer ── */
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+
+    window.addEventListener('load', () => {
+      document.querySelectorAll('#hero .fade-up').forEach(el => el.classList.add('visible'));
+      if (window.lucide) lucide.createIcons();
+    });
+  </script>
+
+</body>
+</html>
